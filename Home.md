@@ -5,9 +5,9 @@
 We have two major stages of this repo in the history:
 
 Twinkle-pulse code:
-<Insert image link here>
+https://www.youtube.com/watch?v=1P5vAqy7N7s
 
 Twinkle-audio code:
-https://drive.google.com/open?id=0B5dEhImbHstQWFd5dFdpYmRWYTA
+https://www.youtube.com/watch?v=5MNX-B2d-Jg
 
 Choosing each one of these repos will change the way the LEDs will react to movement. The top image's codebase will make a pulsing effect while the dancer is moving, and a twinkle effect when the dancer is still. The bottom image's codebase will make the LEDs reactive to audio when the dancer is moving, and twinkle when the dancer is still.
